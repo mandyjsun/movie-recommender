@@ -1,0 +1,11 @@
+{
+  "precision_at_k": 0.2524,
+  "recall_at_k": 0.2895,
+  "ndcg_at_k": 0.3505,
+  "coverage": 0.0126,
+  "diversity": 0.5696,
+  "alpha": 0.8,
+  "k": 10,
+  "n_users_evaluated": 489,
+  "n_users_skipped": 11
+}

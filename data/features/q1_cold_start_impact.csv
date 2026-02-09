@@ -1,0 +1,5 @@
+metric,value
+cold_user_threshold,14.0
+total_interactions,13712390.0
+cold_interactions,268125.0
+cold_interaction_share_pct,1.9553484111814208

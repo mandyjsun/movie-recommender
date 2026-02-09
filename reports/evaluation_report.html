@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommender - Evaluation Report</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; color: #333; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px 14px; text-align: center; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f8f9fa; }
+        tr:last-child { background-color: #d5f4e6; font-weight: bold; }
+        .metric-note { color: #7f8c8d; font-size: 0.9em; margin-top: 5px; }
+        .protocol { background: #f0f4f8; padding: 15px; border-radius: 8px; margin: 15px 0; }
+        img { max-width: 100%; height: auto; margin: 15px 0; border: 1px solid #eee; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Movie Recommender - Evaluation Report</h1>
+
+    <div class="protocol">
+        <strong>Evaluation Protocol:</strong> Per-user 80/20 split | Candidates: test items + 999 sampled negatives | 500 users | Top-10 | Rating threshold: 3.5
+    </div>
+
+    <h2>3-Way Comparison</h2>
+    <table>
+        <tr>
+            <th>Algorithm</th><th>RMSE</th><th>MAE</th><th>P@10</th><th>R@10</th><th>NDCG@10</th><th>Coverage</th><th>Diversity</th>
+        </tr>
+        <tr>
+            <td>SVD (CF)</td>
+            <td>0.8237</td>
+            <td>0.6136</td>
+            <td>0.1481</td>
+            <td>0.1626</td>
+            <td>0.1836</td>
+            <td>0.0114</td>
+            <td>0.8161</td>
+        </tr>
+        <tr>
+            <td>Content-Based</td>
+            <td>-</td>
+            <td>-</td>
+            <td>0.0451</td>
+            <td>0.0789</td>
+            <td>0.0841</td>
+            <td>0.0378</td>
+            <td>0.2655</td>
+        </tr>
+        <tr>
+            <td>Hybrid (alpha=0.8)</td>
+            <td>-</td>
+            <td>-</td>
+            <td>0.2524</td>
+            <td>0.2895</td>
+            <td>0.3505</td>
+            <td>0.0126</td>
+            <td>0.5696</td>
+        </tr>
+    </table>
+    <p class="metric-note">RMSE/MAE: rating prediction accuracy (lower is better). P@K, R@K, NDCG@K, Coverage, Diversity: ranking quality (higher is better).</p>
+
+    <h2>Alpha Sweep</h2>
+    <p>Best alpha: <strong>0.8</strong> (selected by maximum Precision@10)</p>
+    <img src="../output/eval_alpha_sweep.png" alt="Alpha Sweep">
+
+    <h2>3-Way Comparison Chart</h2>
+    <img src="../output/eval_3way_comparison.png" alt="3-Way Comparison">
+</body>
+</html>

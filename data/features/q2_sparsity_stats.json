@@ -1,0 +1,13 @@
+{
+  "total_users": 151353,
+  "total_movies": 49861,
+  "total_ratings": 13712390,
+  "matrix_sparsity": 0.9981829740124786,
+  "matrix_density": 0.001817025987521386,
+  "pct_users_under_20": 32.4427001777302,
+  "pct_movies_under_20": 73.2857343414693,
+  "pct_users_over_50": 41.23010445779073,
+  "pct_movies_over_50": 17.376306131044302,
+  "expected_overlap": 0.1646202518683368,
+  "users_for_80pct_ratings": 30.41631153660648
+}

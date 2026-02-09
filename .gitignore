@@ -1,0 +1,28 @@
+# my virtual enviro
+venv
+.venv
+.env
+logs
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Tools
+.claude/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# Claude 
+CLAUDE.md
+haha.md 
+plan.md
+
+# data 
+data/raw
+data/user

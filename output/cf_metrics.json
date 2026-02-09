@@ -1,0 +1,14 @@
+{
+  "rmse": 0.8236594991109462,
+  "mae": 0.6135525803868438,
+  "best_params": {
+    "n_factors": 50,
+    "n_epochs": 20,
+    "lr_all": 0.01,
+    "reg_all": 0.1
+  },
+  "best_cv_rmse": 0.9259356186717455,
+  "n_train": 10855185,
+  "n_test": 2713797,
+  "tuning_sample_frac": 0.02
+}
